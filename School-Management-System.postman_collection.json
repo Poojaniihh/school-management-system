@@ -1,0 +1,494 @@
+{
+	"info": {
+		"_postman_id": "6fdba888-1161-449e-b2d1-76d4aff7865b",
+		"name": "School-Management-System",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "45497292",
+		"_collection_link": "https://poojani-5446063.postman.co/workspace/Poojani's-Workspace~d10b3e3d-c9a1-488c-826a-89d0b3837741/collection/45497292-6fdba888-1161-449e-b2d1-76d4aff7865b?action=share&source=collection_link&creator=45497292"
+	},
+	"item": [
+		{
+			"name": "Student",
+			"item": [
+				{
+					"name": "create student with profile",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "localhost:8080/api/students",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"students"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get student with profile",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8080/api/students/{id}",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"students",
+								"{id}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update student with profile",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "localhost:8080/api/students/{id}",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"students",
+								"{id}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete student and profile",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8080/api/students/{id}",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"students",
+								"{id}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get only profile",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8080/api/students/{id}/profile",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"students",
+								"{id}",
+								"profile"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get student by grade",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8080/api/students/grade/{gradeLevel}",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"students",
+								"grade",
+								"{gradeLevel}"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Teacher",
+			"item": [
+				{
+					"name": "get teachers by specialization",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8080/api/teachers/specialization/{specialization}",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"teachers",
+								"specialization",
+								"{specialization}"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Course",
+			"item": [
+				{
+					"name": "enroll student",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "localhost:8080/api/courses/{courseId}/enroll/{studentId}",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"courses",
+								"{courseId}",
+								"enroll",
+								"{studentId}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "localhost:8080/api/courses/{courseId}/enroll/bulk",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"courses",
+								"{courseId}",
+								"enroll",
+								"bulk"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "drop student",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8080/api/courses/{courseId}/students/{studentId}",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"courses",
+								"{courseId}",
+								"students",
+								"{studentId}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get available courses",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8080/api/courses/available",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"courses",
+								"available"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "enrollment statistics",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8080/api/courses/{courseId}/enrollment-stats",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"courses",
+								"{courseId}",
+								"enrollment-stats"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "courses by semester",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8080/api/courses/semester/{semester}/year/{year}",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"courses",
+								"semester",
+								"{semester}",
+								"year",
+								"{year}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "courses by department",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8080/api/courses/department/{department}",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"courses",
+								"department",
+								"{department}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "courses by level",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8080/api/courses/level/{level}",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"courses",
+								"level",
+								"{level}"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "School",
+			"item": [
+				{
+					"name": "get students count",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8080/api/schools/{id}/students/count",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"schools",
+								"{id}",
+								"students",
+								"count"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get teachers count",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8080/api/schools/{id}/teachers/count",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"schools",
+								"{id}",
+								"teachers",
+								"count"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "add multiple students",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "localhost:8080/api/schools/{id}/students/bulk",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"schools",
+								"{id}",
+								"students",
+								"bulk"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "transfer student between schools",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "localhost:8080/api/schools/transfer-student",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"schools",
+								"transfer-student"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "find school with min capacity",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8080/api/schools/capacity/{minCapacity}",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"schools",
+								"capacity",
+								"{minCapacity}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "find school by city",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8080/api/schools/city/{city}",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"schools",
+								"city",
+								"{city}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "find school by type",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8080/api/schools/type/{schoolType}",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"schools",
+								"type",
+								"{schoolType}"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
